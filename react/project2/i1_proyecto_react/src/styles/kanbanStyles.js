@@ -1,0 +1,106 @@
+// src/styles/kanbanStyles.js
+export const styles = {
+  page: {
+    minHeight: "100vh",
+    padding: 16,
+    background: "#f6f7fb",
+    fontFamily: "system-ui",
+  },
+  topbar: {
+    display: "flex",
+    gap: 10,
+    flexWrap: "wrap",
+    alignItems: "center",
+    justifyContent: "space-between",
+    marginBottom: 14,
+  },
+  title: { margin: 0, fontSize: 22 },
+  hint: { margin: 0, color: "#666", fontSize: 13 },
+
+  controls: { display: "flex", gap: 10, flexWrap: "wrap", alignItems: "center" },
+  input: {
+    padding: "10px 12px",
+    borderRadius: 12,
+    border: "1px solid #ddd",
+    outline: "none",
+    minWidth: 240,
+  },
+  primary: {
+    padding: "10px 12px",
+    borderRadius: 12,
+    border: "1px solid #111",
+    background: "#111",
+    color: "white",
+    fontWeight: 700,
+    cursor: "pointer",
+  },
+  secondary: {
+    padding: "10px 12px",
+    borderRadius: 12,
+    border: "1px solid #ddd",
+    background: "white",
+    fontWeight: 600,
+    cursor: "pointer",
+  },
+
+  board: {
+    display: "grid",
+    gridTemplateColumns: "repeat(3, minmax(220px, 1fr))",
+    gap: 12,
+    alignItems: "start",
+  },
+  col: {
+    background: "white",
+    border: "1px solid #eee",
+    borderRadius: 16,
+    padding: 12,
+    boxShadow: "0 10px 30px rgba(0,0,0,0.06)",
+    minHeight: 200,
+  },
+  colHeader: {
+    display: "flex",
+    alignItems: "baseline",
+    justifyContent: "space-between",
+    marginBottom: 10,
+    gap: 10,
+  },
+  colTitle: { margin: 0, fontSize: 14, fontWeight: 800 },
+  badge: {
+    fontSize: 12,
+    color: "#555",
+    border: "1px solid #eee",
+    padding: "2px 8px",
+    borderRadius: 999,
+    background: "#fafafa",
+  },
+
+  list: { listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 8 },
+
+  card: {
+    border: "1px solid #eee",
+    borderRadius: 14,
+    padding: 10,
+    background: "#fff",
+    cursor: "grab",
+    userSelect: "none",
+  },
+  cardDragging: {
+    border: "1px solid #ddd",
+    borderRadius: 14,
+    padding: 10,
+    background: "#fff",
+    boxShadow: "0 12px 30px rgba(0,0,0,0.12)",
+    cursor: "grabbing",
+  },
+  cardTitle: { margin: 0, fontSize: 14, fontWeight: 700 },
+  cardMeta: { marginTop: 6, fontSize: 12, color: "#666" },
+
+  empty: {
+    border: "1px dashed #ddd",
+    borderRadius: 14,
+    padding: 10,
+    background: "#fafafa",
+    color: "#666",
+    fontSize: 13,
+  },
+};

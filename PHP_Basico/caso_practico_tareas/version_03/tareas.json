@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "tarea": "Comprar coche",
+        "estado": "pendiente"
+    },
+    {
+        "id": 3,
+        "tarea": "Ordenar libros",
+        "estado": "en progreso"
+    }
+]

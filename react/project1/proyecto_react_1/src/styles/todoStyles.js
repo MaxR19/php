@@ -1,0 +1,67 @@
+export const styles = {
+  page: {
+    minHeight: "100vh",
+    display: "grid",
+    placeItems: "center",
+    padding: 16,
+    fontFamily: "system-ui",
+    background: "#f6f7fb",
+  },
+  card: {
+    width: "min(700px, 100%)",
+    background: "white",
+    border: "1px solid #eee",
+    borderRadius: 16,
+    padding: 16,
+    boxShadow: "0 10px 30px rgba(0,0,0,0.06)",
+  },
+  header: { marginBottom: 12 },
+  sub: { margin: "6px 0 0", color: "#555" },
+
+  row: { display: "flex", gap: 10 },
+  input: {
+    flex: 1,
+    padding: "12px 12px",
+    borderRadius: 12,
+    border: "1px solid #ddd",
+    outline: "none",
+  },
+  primary: {
+    padding: "12px 14px",
+    borderRadius: 12,
+    border: "1px solid #111",
+    background: "#111",
+    color: "white",
+    cursor: "pointer",
+    fontWeight: 600,
+  },
+
+  list: { listStyle: "none", padding: 0, margin: "14px 0 0" },
+  empty: {
+    padding: "12px 10px",
+    borderRadius: 12,
+    border: "1px dashed #ddd",
+    background: "#fafafa",
+    color: "#666",
+  },
+  item: {
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 10,
+    padding: "10px 10px",
+    borderRadius: 12,
+    border: "1px solid #eee",
+    marginBottom: 8,
+  },
+  left: { display: "flex", alignItems: "center", gap: 10 },
+  text: { fontSize: 14 },
+
+  danger: {
+    padding: "8px 10px",
+    borderRadius: 12,
+    border: "1px solid #f1c1c1",
+    background: "#fff5f5",
+    cursor: "pointer",
+  },
+};

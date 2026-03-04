@@ -1,0 +1,16 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: miapp_mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: miapp
+      MYSQL_USER: miuser
+      MYSQL_PASSWORD: mipass
+    ports:
+      - "3307:3306"
+    volumes:
+      - miapp_dbdata:/var/lib/mysql
+
+volumes:
+  miapp_dbdata:
